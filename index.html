@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I Love Chandannagar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #fff;
+      overflow-x: hidden;
+      text-align: center;
+      padding: 10px;
+    }
+
+    h1 {
+      font-size: clamp(40px, 10vw, 100px); /* responsive scaling */
+      word-wrap: break-word;
+      line-height: 1.2;
+    }
+
+    #l:hover,
+    #l:active {
+      color: rgb(230, 71, 71);
+      transition: 0.3s ease;
+    }
+
+    a {
+      text-decoration: none;
+      color: black;
+      cursor: pointer;
+    }
+
+    /* Touch-friendly tap highlight disable */
+    a, b {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 12vw;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>
+    <b id="i">I</b> <b id="l"> love</b>
+    <i><a href="#" onclick="handleclick()">Chandannagar</a></i>
+  </h1>
+
+  <script>
+    function handleclick() {
+      const a = prompt("Give password!");
+      if (a === "chandannagar") {
+        alert("Easter egg!");
+        window.location.href = "https://en.wikipedia.org/wiki/Chandannagar";
+      } else {
+        alert("Wrong password!");
+      }
+    }
+  </script>
+</body>
+</html>
